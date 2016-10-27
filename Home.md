@@ -1,4 +1,4 @@
-<img src="http://i.imgur.com/ZUZk4AH.png" alt="Partly Cloudy Icon" width="400" />
+<img src="http://i.imgur.com/ZUZk4AH.png" alt="Partly Cloudy Icon" width="300" />
 
 
 
