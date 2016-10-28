@@ -1,1 +1,1 @@
-Footer
+If you found this repository and think you see an error, I would welcome an issue or better yet a pull request.
