@@ -1,1 +1,1 @@
-If you found this wiki through google and think you see an error, I would welcome an issue or a pull request.
+If you found this wiki through google and think you see an error, I would welcome an issue or pull request.
