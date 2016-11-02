@@ -3,4 +3,6 @@
 * [[Bash]]
 * [[C]]
 
-
+**Sum Primes**
+* [[Common Lisp]]
+* [[Java]]
