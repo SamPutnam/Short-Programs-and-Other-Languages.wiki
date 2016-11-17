@@ -4,6 +4,4 @@
 * [[C]]
 * [[Common Lisp]]
 
-**Sum Primes**
-* [[Common Lisp]]
-* [[Java]]
+
