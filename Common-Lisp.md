@@ -25,8 +25,7 @@ Fibonacci, From The Top
      (defvar fibTopNum 0)
      (defvar fibTopIter 0)
      (loop
-    ;Increment the iterator
-      (incf fibTopIter)
+      (incf fibTopIter)  "Increment the iterator"
     ;Get the next number
       (setq fibTopNum (+ fibTopNum fibTopIter))
      (print fibTopNum)
