@@ -32,7 +32,7 @@ Fibonacci, From The Top
      (print (numDivisors fibTopNum))
      (terpri)
     ;First to have over five hundred divisors
-     (when (> (numDivisors fibTopNum) 500)
+     (when (> (numDivisors fibTopNum) 100)
      (return fibTopNum)))
      (print fibTopNum))
 
