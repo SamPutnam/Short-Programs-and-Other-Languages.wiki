@@ -1,3 +1,4 @@
+Hello, You
 ```
 (defvar *name* (read))
 
@@ -9,3 +10,31 @@
 
 (hello-you *name*)
 ```
+Fibonacci, From The Top
+    (defvar numDiv 0)
+    ;Helper function
+    (defun numDivisors (number) "Get the number of divisors of a number"
+     (setq numDiv 2)
+     (loop for n from 2 to (/ number 2) do
+     (if (= 0 (mod number n))
+     (incf numDiv)))
+     (return-from numDivisors numDiv))
+
+    (defun main () "Main"
+     (defvar fibTopNum 0)
+     (defvar fibTopIter 0)
+     (loop
+    ;Increment the iterator
+      (incf fibTopIter)
+    ;Get the next number
+      (setq fibTopNum (+ fibTopNum fibTopIter))
+     (print fibTopNum)
+     (print (numDivisors fibTopNum))
+     (terpri)
+    ;First to have over five hundred divisors
+     (when (> (numDivisors fibTopNum) 500)
+     (return fibTopNum)))
+     (print fibTopNum))
+
+    (main)
+        
