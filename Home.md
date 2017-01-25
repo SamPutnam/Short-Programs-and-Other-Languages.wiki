@@ -2,4 +2,4 @@
 
 
 
-Welcome to the Short-Programs-and-Other-Languages wiki. Please choose your topic from the sidebar on the right.
+Welcome to the Short-Programs-and-Other-Languages wiki. Please choose your language from the sidebar on the right.
